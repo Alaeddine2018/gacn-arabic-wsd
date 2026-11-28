@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "GACN: gloss-aware cross-attention for Arabic word sense disambiguation, code and results"
 version: 1.0.0
+doi: 10.5281/zenodo.24634559
 date-released: 2026-11-28
 license: MIT
 repository-code: "https://github.com/Alaeddine2018/gacn-arabic-wsd"

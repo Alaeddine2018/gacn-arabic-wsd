@@ -1,4 +1,6 @@
-# GACN: gloss-aware cross-attention for Arabic word sense disambiguation
+# GACN: gloss aware cross attention for Arabic word sense disambiguation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24634559.svg)](https://doi.org/10.5281/zenodo.24634559)
 
 Code, splits and results for the paper
 
