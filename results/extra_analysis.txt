@@ -1,0 +1,57 @@
+group sizes {'function': 438, 'noun': 1101, 'adj': 360, 'verb': 243, 'other': 25}
+== accuracy by part of speech (mean over seeds)
+biencoder arabert {'noun': 94.35, 'adj': 95.5, 'verb': 89.96, 'function': 95.94, 'other': 96.0}
+concat arabert {'noun': 91.04, 'adj': 93.78, 'verb': 89.38, 'function': 94.43, 'other': 96.0}
+concat marbert {'noun': 92.82, 'adj': 94.72, 'verb': 88.97, 'function': 94.25, 'other': 96.0}
+first_sense - {'noun': 36.97, 'adj': 51.94, 'verb': 39.51, 'function': 73.06, 'other': 76.0}
+gacn arabert {'noun': 95.08, 'adj': 96.44, 'verb': 90.29, 'function': 96.48, 'other': 96.0}
+gacn marbert {'noun': 94.22, 'adj': 96.83, 'verb': 88.81, 'function': 95.94, 'other': 96.0}
+gacn-attn arabert {'noun': 93.7, 'adj': 95.37, 'verb': 89.16, 'function': 96.27, 'other': 96.0}
+gacn-cnn arabert {'noun': 94.97, 'adj': 96.39, 'verb': 91.08, 'function': 96.5, 'other': 96.0}
+gacn-lstm arabert {'noun': 93.58, 'adj': 95.19, 'verb': 88.89, 'function': 95.81, 'other': 96.0}
+mfs - {'noun': 92.28, 'adj': 93.06, 'verb': 87.65, 'function': 92.92, 'other': 96.0}
+== function-word lemmas with at least 40 test occurrences: error rate %
+فِي2 111 ['biencoder-arabert:1.4', 'concat-arabert:1.1', 'concat-marbert:1.8', 'first_sense--:2.7', 'gacn-arabert:0.9', 'gacn-marbert:0.7', 'gacn-attn-arabert:1.8', 'gacn-cnn-arabert:0.9', 'gacn-lstm-arabert:1.5', 'mfs--:1.8']
+مِنْ 67 ['biencoder-arabert:6.6', 'concat-arabert:12.2', 'concat-marbert:11.6', 'first_sense--:11.9', 'gacn-arabert:6.6', 'gacn-marbert:8.4', 'gacn-attn-arabert:5.0', 'gacn-cnn-arabert:7.0', 'gacn-lstm-arabert:6.0', 'mfs--:22.4']
+عَلَى2 49 ['biencoder-arabert:4.1', 'concat-arabert:4.1', 'concat-marbert:4.5', 'first_sense--:4.1', 'gacn-arabert:2.0', 'gacn-marbert:2.9', 'gacn-attn-arabert:4.1', 'gacn-cnn-arabert:2.0', 'gacn-lstm-arabert:3.4', 'mfs--:4.1']
+إِلَى 41 ['biencoder-arabert:7.8', 'concat-arabert:9.3', 'concat-marbert:9.8', 'first_sense--:90.2', 'gacn-arabert:7.3', 'gacn-marbert:10.7', 'gacn-attn-arabert:8.9', 'gacn-cnn-arabert:9.8', 'gacn-lstm-arabert:10.6', 'mfs--:9.8']
+== tie-aware accuracy (a prediction with the same score as the gold sense counts as correct)
+biencoder arabert 94.68
+concat arabert 92.33
+concat marbert 93.23
+first_sense - 47.49
+gacn arabert 95.34
+gacn marbert 94.58
+gacn-attn arabert 94.29
+gacn-cnn arabert 95.39
+gacn-lstm arabert 94.14
+mfs - 92.16
+== accuracy on instances whose gold score is 100
+n 1930
+biencoder arabert 95.43
+concat arabert 93.18
+concat marbert 94.03
+first_sense - 48.03
+gacn arabert 95.88
+gacn marbert 95.2
+gacn-attn arabert 94.75
+gacn-cnn arabert 95.84
+gacn-lstm arabert 94.7
+mfs - 93.16
+== GACN against the bi-encoder, same seed: instances only one of them gets right
+42 GACN only 41 bi-encoder only 37
+43 GACN only 46 bi-encoder only 37
+44 GACN only 43 bi-encoder only 26
+45 GACN only 54 bi-encoder only 28
+46 GACN only 50 bi-encoder only 33
+== best epoch and validation accuracy
+('biencoder', 'arabert', 'grouped') best epochs [5, 6, 5, 6, 6] dev 94.46
+('concat', 'arabert', 'grouped') best epochs [5, 4, 6, 6, 6] dev 91.15
+('concat', 'arabert', 'instance') best epochs [6, 5, 6] dev 92.57
+('concat', 'marbert', 'grouped') best epochs [4, 4, 2, 5, 6] dev 91.15
+('gacn', 'arabert', 'grouped') best epochs [6, 6, 6, 6, 6] dev 94.76
+('gacn', 'arabert', 'instance') best epochs [6, 4, 5] dev 95.03
+('gacn', 'marbert', 'grouped') best epochs [6, 4, 5, 5, 5] dev 93.33
+('gacn-attn', 'arabert', 'grouped') best epochs [6, 6, 5] dev 93.15
+('gacn-cnn', 'arabert', 'grouped') best epochs [6, 4, 5] dev 94.68
+('gacn-lstm', 'arabert', 'grouped') best epochs [5, 5, 5] dev 93.65

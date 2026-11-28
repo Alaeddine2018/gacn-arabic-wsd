@@ -1,0 +1,37 @@
+{
+ "entries": 715,
+ "sentence_ids": 708,
+ "distinct_contexts": 708,
+ "instances": 22924,
+ "truncated_to_6": 7377,
+ "gold_below_100": 2445,
+ "gold_ties": 464,
+ "grouped": {
+  "train": 18315,
+  "dev": 2442,
+  "test": 2167,
+  "test_context_in_train": 0,
+  "test_unseen_lemma": 103,
+  "test_K": {
+   "2": 479,
+   "3": 368,
+   "4": 314,
+   "5": 203,
+   "6": 803
+  }
+ },
+ "instance": {
+  "train": 18339,
+  "dev": 2292,
+  "test": 2293,
+  "test_context_in_train": 2293,
+  "test_unseen_lemma": 110,
+  "test_K": {
+   "2": 501,
+   "3": 386,
+   "4": 356,
+   "5": 200,
+   "6": 850
+  }
+ }
+}
