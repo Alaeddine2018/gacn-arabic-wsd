@@ -1,0 +1,11 @@
+{
+  "title": "gacn-arabic-wsd: code, splits and results for gloss aware cross attention in Arabic word sense disambiguation on SALMA",
+  "upload_type": "software",
+  "description": "Code, sentence grouped and instance level splits, per run predictions and result tables for the study 'Gloss-Aware Cross-Attention for Arabic Word Sense Disambiguation: A Leakage-Free, Multi-Seed Evaluation on SALMA'. The SALMA corpus itself is not included; it is available from https://sina.birzeit.edu/salma/.",
+  "creators": [
+    {"name": "Abderrahim, Mohammed Alaeddine", "affiliation": "Department of Computer Science, Abou Bekr Belkaid University, Tlemcen, Algeria"}
+  ],
+  "keywords": ["word sense disambiguation", "Arabic NLP", "SALMA", "gloss", "cross attention"],
+  "license": "MIT",
+  "access_right": "open"
+}
